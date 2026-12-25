@@ -22,7 +22,6 @@ body {
     line-height: 1.6;
 }
 
-/* Navbar */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -47,6 +46,7 @@ body {
     height: 150px;
     border-radius: 50%;
     object-fit: cover;
+    position: sticky;
 } 
 
 .nav-links {
@@ -65,7 +65,6 @@ body {
     color: var(--text-primary);
 }
 
-/* Hero Section */
 .hero {
     min-height: 80vh;
     display: flex;
@@ -93,7 +92,6 @@ body {
     margin-bottom: 2rem;
 }
 
-/* Buttons */
 .hero-actions {
     display: flex;
     gap: 1rem;
@@ -125,7 +123,6 @@ body {
     background-color: var(--card-bg);
 }
 
-/* Sections */
 section {
     padding: 5rem 5%;
 }
@@ -136,7 +133,6 @@ section h2 {
     text-align: center;
 }
 
-/* Projects Grid */
 .project-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -187,7 +183,6 @@ section h2 {
     color: var(--accent-color);
 }
 
-/* Skills Grid */
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -210,7 +205,6 @@ section h2 {
     color: var(--text-secondary);
 }
 
-/* Footer */
 footer {
     display: flex;
     justify-content: space-between;
@@ -234,10 +228,9 @@ footer {
     color: var(--text-primary);
 }
 
-/* Responsive Media Query */
 @media (max-width: 768px) {
     .nav-links {
-        display: none; /* Can be expanded with mobile hamburger menu */
+        display: none;
     }
     footer {
         flex-direction: column;
